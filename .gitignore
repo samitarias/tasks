@@ -1,0 +1,15 @@
+# Entorno virtual
+venv/
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+# Variables de entorno
+.env
+
+# Base de datos (si usas SQLite)
+*.db
+
+# Logs
+*.log
